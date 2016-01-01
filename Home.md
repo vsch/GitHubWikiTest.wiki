@@ -2,4 +2,4 @@ Welcome to the GitHubWikiTest wiki!
 
 [../](../)
 
-[/normal-file](/wiki/normal-file)
+[/normal-file](/wiki/normal-file.md)
